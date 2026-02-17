@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Robot Framework output
+results/
+output.xml
+log.html
+report.html
+*.png
+
+# IDE
+.idea/
+.vscode/
+*.pyc
+__pycache__/
+
+# Temp files
+*.tmp
+*.log
+test_run.txt
+test_run_err.txt
+pip_output.txt
+browser_init.txt
+browser_init_err.txt
+
+# Other
+IniPrompt.md
